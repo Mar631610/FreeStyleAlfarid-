@@ -1,0 +1,218 @@
+<!DOCTYPE html>  <html lang="ar" dir="rtl">  
+<head>  
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>Free Style Alfarid</title>  
+  <style>  
+    body {  
+      margin: 0;  
+      font-family: 'Tahoma', sans-serif;  
+      background-image: url('https://i.ibb.co/C5ppnkyF/IMG-20250709-WA0034.jpg');  
+      background-size: cover;  
+      background-position: center;  
+      background-repeat: no-repeat;  
+      color: #fff;  
+      text-shadow: 1px 1px 3px black;  
+    }  .overlay {  
+  background: rgba(0, 0, 0, 0.6);  
+  min-height: 100vh;  
+  padding: 20px;  
+}  
+
+header {  
+  text-align: center;  
+  padding: 30px 10px;  
+}  
+
+header h1 {  
+  font-size: 40px;  
+  color: gold;  
+  margin: 0;  
+}  
+
+header p {  
+  font-size: 22px;  
+  color: #ccc;  
+}  
+
+section {  
+  max-width: 800px;  
+  margin: auto;  
+  padding: 20px;  
+  background: rgba(255, 255, 255, 0.1);  
+  border-radius: 15px;  
+  margin-bottom: 30px;  
+}  
+
+h2 {  
+  color: gold;  
+}  
+
+ul li {  
+  cursor: pointer;  
+  padding: 10px;  
+  transition: 0.3s;  
+}  
+
+ul li:hover {  
+  background: rgba(255, 255, 255, 0.2);  
+}  
+
+footer {  
+  text-align: center;  
+  padding: 20px;  
+  color: #aaa;  
+  font-size: 14px;  
+}  
+
+a {  
+  color: #ffcc00;  
+  text-decoration: none;  
+}  
+
+a:hover {  
+  text-decoration: underline;  
+}  
+
+/* Modal Styles */  
+.modal {  
+  display: none;  
+  position: fixed;  
+  top: 0; left: 0;  
+  width: 100%; height: 100%;  
+  background: rgba(0,0,0,0.7);  
+  z-index: 999;  
+  justify-content: center;  
+  align-items: center;  
+}  
+
+.modal-content {  
+  background: #222;  
+  padding: 30px;  
+  border-radius: 15px;  
+  max-width: 400px;  
+  width: 90%;  
+  text-align: right;  
+  box-shadow: 0 0 10px #000;  
+}  
+
+.modal-content h3 {  
+  color: gold;  
+  margin-bottom: 20px;  
+}  
+
+.modal-content input {  
+  width: 100%;  
+  padding: 10px;  
+  margin-bottom: 15px;  
+  border: none;  
+  border-radius: 8px;  
+}  
+
+.modal-content button {  
+  padding: 10px 20px;  
+  background: gold;  
+  border: none;  
+  border-radius: 8px;  
+  cursor: pointer;  
+  font-weight: bold;  
+}  
+
+.close {  
+  float: left;  
+  color: red;  
+  font-size: 20px;  
+  cursor: pointer;  
+}
+
+  </style>  
+</head>  
+<body>  
+  <div class="overlay">  
+    <header>  
+      <h1>Free Style Alfarid</h1>  
+      <p>مصنع الأبطال ✊<br> Champions Factory</p>  
+    </header>  <section>  
+  <h2>عن الأكاديمية / About the Academy</h2>  
+  <p>  
+    شكرا لاختيارك Free Style Academy Alfarid ✊<br>  
+    Thank you for choosing Free Style Academy Alfarid ✊<br><br>  
+    تتشرف الأكاديمية بالرد على جميع استفساراتكم، وتحديد أيام وساعات التدريب حسب المرحلة السنية والمستوى.<br>  
+    We are pleased to answer your inquiries and set training days and times based on age and level.  
+  </p>  
+</section>  
+
+<section>  
+  <h2>الأنشطة الرياضية / Sports Activities</h2>  
+  <ul>  
+    <li onclick="openForm()">الكونغ فو ☯️ / Kung Fu</li>  
+    <li onclick="openForm()">الكيك بوكس 🥊 / Kick Boxing</li>  
+    <li onclick="openForm()">الكاراتيه 🥋 / Karate</li>  
+    <li onclick="openForm()">التيكوندو 🥋 / Taekwondo</li>  
+    <li onclick="openForm()">الملاكمة 🥊 / Boxing</li>  
+    <li onclick="openForm()">جمباز 🤸‍♀️ / Gymnastics</li>  
+    <li onclick="openForm()">السباحة 🏊 / Swimming</li>  
+    <li onclick="openForm()">MMA، سيلات، جوجيتسو، باركور، استريت ورك أوت<br> MMA, Silat, Jujitsu, Parkour, Street Workout</li>  
+  </ul>  
+</section>  
+
+<section>  
+  <h2>الفروع / Branches</h2>  
+  <ul>  
+    <li>📌 فرع اللبيني – المريوطية، هرم بجوار كنتاكي<br>Lebiny Branch - Mariouteya, near KFC</li>  
+    <li>📌 فرع الهرم وفيصل – شارع محمود خليل النحاس<br>Haram & Faisal Branch – Mahmoud Khalil Al-Nahhas St.</li>  
+    <li>📌 فرع المنصورية – نادي أبو الهول<br>Mansouria Branch – Abou Al-Hol Club</li>  
+    <li>📌 فرع المجزر – شارع المجزر الآلي فوق أسماك جمبريكو<br>Magzar Branch – Above Gambariko Fish Market</li>  
+  </ul>  
+</section>  
+
+<section>  
+  <h2>وسائل التواصل / Contact</h2>  
+  <p>  
+    تواصل معنا عبر الهاتف أو الواتساب.<br>  
+    Contact us via phone or WhatsApp.  
+  </p>  
+</section>  
+
+<footer>  
+  &copy; 2025 Free Style Alfarid Academy - All rights reserved.  
+</footer>
+
+  </div>    <!-- Modal Form -->    <div class="modal" id="formModal">  
+    <div class="modal-content">  
+      <span class="close" onclick="closeForm()">&times;</span>  
+      <h3>التسجيل / Register</h3>  
+      <input type="text" placeholder="الاسم / Name">  
+      <input type="tel" placeholder="رقم الهاتف / Phone Number">  
+      <input type="tel" placeholder="رقم الواتساب / WhatsApp">  
+      <input type="text" placeholder="الموقع / Location">  
+      <button onclick="submitForm()">إرسال / Submit</button>  
+    </div>  
+  </div>    <script>  
+    function openForm() {  
+      document.getElementById("formModal").style.display = "flex";  
+    }  
+  
+    function closeForm() {  
+      document.getElementById("formModal").style.display = "none";  
+    }  
+  
+    function submitForm() {  
+      alert("تم إرسال البيانات! / Your info has been submitted!");  
+      closeForm();  
+    }  
+  </script>  </body>  
+</html><section>  
+  <h2>وسائل التواصل / Contact</h2>  
+  <p>  
+    تواصل معنا عبر الهاتف أو الواتساب.<br>  
+    Contact us via phone or WhatsApp.  
+  </p>  
+  <p>  
+    <a href="https://wa.me/message/VKAYPLQDULFKB1" target="_blank">📱 واتساب / WhatsApp</a> |  
+    <a href="https://www.facebook.com/FreeStyleAlfarid" target="_blank">📘 فيسبوك / Facebook</a> |  
+    <a href="https://www.instagram.com/freestylefaridelwensh/" target="_blank">📸 إنستجرام / Instagram</a> |  
+    <a href="https://www.tiktok.com/@free_style_alfarid" target="_blank">🎵 تيك توك / TikTok</a> |  
+    <a href="https://www.youtube.com/channel/UCuFJPCUKFX9GnmWEjT-hn6g" target="_blank">▶️ يوتيوب / YouTube</a>  
+  </p>  
+</section>
